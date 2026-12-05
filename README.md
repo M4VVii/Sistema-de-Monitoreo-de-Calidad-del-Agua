@@ -14,7 +14,10 @@
         <strong>INSTITUTO POLITÉCNICO NACIONAL</strong><br>
         <strong>ESCUELA SUPERIOR DE CÓMPUTO</strong><br><br>
         Ingeniería en Inteligencia Artificial<br>
-        Paradigmas de Programación — Práctica Paradigma Orientado a Objetos<br>
+        Paradigmas de Programación — Práctica Paradigma Orientado a Objetos<br><br>  
+        ALUMNOS:<br>
+        Valencia Villanueva Adrian(MAVV)<br>
+        Vazquez Guillen Nina Sofia(NISO)<br><br>
         Semestre: 2027-1<br>
       </td>
       <td align="center" valign="middle">
@@ -188,5 +191,5 @@ python main.py
 
 ---
 
-***Repositorio mantenido por MAVV.*** 🫰
+***Repositorio mantenido por MAVV y NISO.*** 🫰
 </div>
