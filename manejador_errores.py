@@ -10,8 +10,9 @@
     |                                                                            |
     |   TÍTULO: Sistema de Monitoreo de Calidad del Agua.                        |
     |           Gestión Centralizada de Errores (manejador_errores.py).          |
-    |   ALUMNO:                                                                  |
+    |   ALUMNOS:                                                                  |
     |    - Valencia Villanueva Adrian                                            |
+    |    - Vazquez Guillen Nina Sofia                                            |
     |____________________________________________________________________________|
 """
 

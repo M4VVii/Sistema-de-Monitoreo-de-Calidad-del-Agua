@@ -10,8 +10,9 @@
     |                                                                            |
     |   TÍTULO: Sistema de Monitoreo de Calidad del Agua.                        |
     |           Clase MedicionAgua y Encapsulamiento (medicion.py).              |
-    |   ALUMNO:                                                                  |
+    |   ALUMNOS:                                                                  |
     |    - Valencia Villanueva Adrian                                            |
+    |    - Vazquez Guillen Nina Sofia                                            |
     |____________________________________________________________________________|
 """
 

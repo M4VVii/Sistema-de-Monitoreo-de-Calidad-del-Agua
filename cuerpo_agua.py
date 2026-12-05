@@ -10,8 +10,9 @@
     |                                                                            |
     |   TÍTULO: Sistema de Monitoreo de Calidad del Agua.                        |
     |           Clases CuerpoAgua y Laguna - Herencia Simple (cuerpo_agua.py).   |
-    |   ALUMNO:                                                                  |
+    |   ALUMNOS:                                                                  |
     |    - Valencia Villanueva Adrian                                            |
+    |    - Vazquez Guillen Nina Sofia                                            |
     |____________________________________________________________________________|
 """
 

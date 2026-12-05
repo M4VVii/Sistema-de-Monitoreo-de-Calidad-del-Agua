@@ -10,8 +10,9 @@
     |                                                                            |
     |   TÍTULO: Sistema de Monitoreo de Calidad del Agua.                        |
     |           Evaluadores y Herencia Múltiple / MRO (evaluadores.py).          |
-    |   ALUMNO:                                                                  |
+    |   ALUMNOS:                                                                  |
     |    - Valencia Villanueva Adrian                                            |
+    |    - Vazquez Guillen Nina Sofia                                            |
     |____________________________________________________________________________|
 """
 

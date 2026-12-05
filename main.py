@@ -10,8 +10,9 @@
     |                                                                            |
     |   TÍTULO: Sistema de Monitoreo de Calidad del Agua.                        |
     |           Programa Principal y Menú de Consola (main.py).                  |
-    |   ALUMNO:                                                                  |
+    |   ALUMNOS:                                                                  |
     |    - Valencia Villanueva Adrian                                            |
+    |    - Vazquez Guillen Nina Sofia                                            |
     |____________________________________________________________________________|
 """
 
